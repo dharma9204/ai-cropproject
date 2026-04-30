@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R²,MAPE%,vs Baseline%
+KNN,0.1172,0.1751,0.9918,1.46,92.87
+Random Forest,0.1336,0.2017,0.9891,1.6,91.87
+Decision Tree,0.14,0.2193,0.9871,1.71,91.48
+Gradient Boosting,0.1519,0.2235,0.9866,1.81,90.76
+Linear Regression,0.5637,0.688,0.873,6.75,65.71
